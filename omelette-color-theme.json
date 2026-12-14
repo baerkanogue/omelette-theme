@@ -165,6 +165,7 @@
         "editorWarning.foreground": "#ffa770",
         "editorInfo.foreground": "#8fe09e",
         "editorHint.foreground": "#9694ff",
+        "list.invalidItemForeground": "#ffa770",
         ////////////////////////////////////////// SUGGEST ICONS
         "symbolIcon.classForeground": "#9694ff",
         "symbolIcon.objectForeground": "#9694ff",
