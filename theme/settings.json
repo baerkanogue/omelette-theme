@@ -71,5 +71,6 @@
         "1px dashed",
         "1px dashed",
         "1px dashed"
-    ]
+    ],
+    "editor.minimap.showRegionSectionHeaders": false
 }
